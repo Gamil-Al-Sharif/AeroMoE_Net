@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use AeroMoE_Net in your research, design studies, or software, please cite it using the metadata below."
+title: "AeroMoE_Net: Pure-NumPy Physics-Gated Mixture-of-Experts Aerodynamic Solver & Shape Optimizer"
+version: "1.0.0"
+date-released: "2026-12-03"
+license: "MIT"
+repository-code: "https://github.com/Gamil-Al-Sharif/AeroMoE_Net"
+url: "https://github.com/Gamil-Al-Sharif/AeroMoE_Net"
+authors:
+  - family-names: "Al-Sharif"
+    given-names: "Gamil Abdullah"
+    email: "mely104haja@gmail.com"
+    affiliation: "Department of Mechanical Engineering, Sana'a, Yemen"
+  - family-names: "Al-Wazir"
+    given-names: "Yahya Abdullah"
+    affiliation: "Department of Mechanical Engineering, Sana'a, Yemen"
+keywords:
+  - aerodynamics
+  - airfoil
+  - mixture-of-experts
+  - boundary-layer
+  - xfoil
+  - surrogate-model
+  - shape-optimization
+  - numpy

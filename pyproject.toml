@@ -1,0 +1,93 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aeromoe-net"
+version = "1.0.0"
+description = "100% Pure-NumPy, PyTorch-free physics-gated Mixture-of-Experts aerodynamic solver, 64-node boundary-layer predictor, and airfoil shape optimizer."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Gamil Abdullah Al-Sharif", email = "mely104haja@gmail.com" },
+    { name = "Yahya Abdullah Al-Wazir" },
+]
+keywords = [
+    "aerodynamics",
+    "airfoil",
+    "xfoil",
+    "mixture-of-experts",
+    "boundary-layer",
+    "surrogate-model",
+    "shape-optimization",
+    "numpy",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "tqdm>=4.65",
+]
+
+[project.optional-dependencies]
+benchmark = [
+    "neuralfoil>=0.3",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[project.urls]
+Homepage = "https://github.com/Gamil-Al-Sharif/AeroMoE_Net"
+Repository = "https://github.com/Gamil-Al-Sharif/AeroMoE_Net"
+Issues = "https://github.com/Gamil-Al-Sharif/AeroMoE_Net/issues"
+
+[project.scripts]
+aeromoe-infer = "AeroMoE_Net_infer_np:main"
+aeromoe-compare = "compare_airfoils_xfoil:main"
+
+[tool.setuptools]
+py-modules = [
+    "AeroMoE_Net_infer_np",
+    "AeroMoE_Net_super_engine_np",
+    "compare_airfoils_xfoil",
+]
+packages = [
+    "aeromoe_net",
+    "aeromoe_net.models_data",
+]
+
+[tool.setuptools.package-dir]
+"aeromoe_net" = "aeromoe_net"
+"aeromoe_net.models_data" = "Models"
+
+[tool.setuptools.package-data]
+"aeromoe_net.models_data" = ["*.npz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["Models", "docs", "airfoils", "examples"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+ignore = ["E402", "E501", "E701", "E702", "E741"]
