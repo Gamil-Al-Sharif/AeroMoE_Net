@@ -464,7 +464,7 @@ If you use `AeroMoE_Net` in research, coursework, or aerodynamic design, please 
 ```bibtex
 @software{al_sharif_aeromoe_net_2026,
   author       = {Al-Sharif, Gamil Abdullah and Al-Wazir, Yahya Abdullah},
-  title        = {{AeroMoE\_Net}: Pure-NumPy Physics-Gated Mixture-of-Experts Aerodynamic Solver and Shape Optimizer},
+  title        = "{AeroMoE\_Net}: Pure-NumPy Physics-Gated Mixture-of-Experts Aerodynamic Solver and Shape Optimizer",
   year         = {2026},
   version      = {1.0.0},
   institution  = {Department of Mechanical Engineering, Sana'a, Yemen},
